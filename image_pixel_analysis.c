@@ -67,7 +67,7 @@ void increase_pixel_values(){
     };
     printf("Values have got updated!\n");
 };
-// calculating total pixel value in a user specified window
+// calculating total pixel value in a user specified
 void specific_window(){
     int left;
     int right;
